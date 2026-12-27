@@ -4,14 +4,14 @@
 
 실버벨 스튜디오의 배틀로얄 장르 무료 게임. 하늘에서 떨어져 마법 80가지로 싸우고, 마지막까지 남으면 이깁니다.
 
-**지금은 시험판(v0.1.0)입니다.** 윈도우만 있습니다.
+**지금은 시험판(v0.1.3)입니다.** 윈도우만 있습니다.
 
 ![로비](img/lobby.jpg)
 ![전장](img/field.jpg)
 
 ## 받기
 
-1. [Releases](../../releases)에서 `SilverbellBreak_v0.1.0_Windows.zip`을 받습니다. 약 890MB입니다.
+1. [Releases](../../releases)에서 `SilverbellBreak_v0.1.3_Windows.zip`을 받습니다. 약 890MB입니다.
 2. 압축을 풉니다. 압축 파일 안에서 바로 켜면 안 켜집니다.
 3. `SilverbellBreak.exe`를 두 번 누릅니다.
 4. 파란 창 「Windows의 PC 보호」가 뜨면 「추가 정보」 → 「실행」을 누릅니다. 정식 등록을 하지 않은 앱이라 뜨는 창입니다.
