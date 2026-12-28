@@ -2,14 +2,11 @@
 
 # 실버벨 브레이크
 
-실버벨 스튜디오의 배틀로얄 장르 무료 게임. 하늘에서 떨어져 마법 80가지로 싸우고, 마지막까지 남으면 이깁니다.
+스튜디오 실버벨
 
 **지금은 시험판(v0.1.3)입니다.** 윈도우만 있습니다.
 
-![로비](img/lobby.jpg)
-![전장](img/field.jpg)
-
-## 받기
+## 설치와 실행
 
 1. [Releases](../../releases)에서 `SilverbellBreak_v0.1.3_Windows.zip`을 받습니다. 약 890MB입니다.
 2. 압축을 풉니다. 압축 파일 안에서 바로 켜면 안 켜집니다.
@@ -17,27 +14,6 @@
 4. 파란 창 「Windows의 PC 보호」가 뜨면 「추가 정보」 → 「실행」을 누릅니다. 정식 등록을 하지 않은 앱이라 뜨는 창입니다.
 
 초록색 「Code」 단추로 받는 파일에는 게임이 들어 있지 않습니다.
-
-## 조작
-
-| 키 | 하는 일 |
-|---|---|
-| W A S D | 이동, 계속 걸으면 달리기 |
-| Space | 점프, 공중에서 길게 누르면 비행 |
-| Shift | 블링크 |
-| 좌클릭 | 기본 공격 |
-| 우클릭 · Q · E · R | 장착한 마법 |
-| 1 · 2 · 3 | 체력 · 마나 · SP 물약 |
-| F | 상자 열기, 줍기, 거래 |
-| Tab · I · K · M | 상태 · 장비 · 마법 · 지도 |
-
-## 할 수 있는 것
-
-- 솔로 · 듀오 · 스쿼드 (봇과 함께)
-- 연습장, 튜토리얼
-- 「친구와」: 온라인 방. 아직 시험 중이라 끊기거나 이상할 수 있습니다.
-
-버벅이면 설정에서 그래픽을 낮춰 주세요. 권장 사양은 아직 재지 못했습니다.
 
 ## 계정과 저장
 
@@ -56,4 +32,4 @@
 
 ---
 
-**English**: Free magic battle royale for Windows, Korean only. Download the zip from Releases, extract it, and run `SilverbellBreak.exe`. This is an early test build.
+**English**: Free game for Windows, Korean only. Download the zip from Releases, extract it, and run `SilverbellBreak.exe`. This is an early test build.
