@@ -4,11 +4,11 @@
 
 스튜디오 실버벨
 
-**지금은 시험판(v0.1.5)입니다.** 윈도우만 있습니다.
+**지금은 시험판(v0.1.6)입니다.** 윈도우만 있습니다.
 
 ## 설치와 실행
 
-1. [Releases](../../releases)에서 `SilverbellBreak_v0.1.5_Windows.zip`을 받습니다. 약 830MB입니다.
+1. [Releases](../../releases)에서 `SilverbellBreak_v0.1.6_Windows.zip`을 받습니다. 약 830MB입니다.
 2. 압축을 풉니다. 압축 파일 안에서 바로 켜면 안 켜집니다.
 3. `SilverbellBreak.exe`를 두 번 누릅니다.
 4. 파란 창 「Windows의 PC 보호」가 뜨면 「추가 정보」 → 「실행」을 누릅니다. 정식 등록을 하지 않은 앱이라 뜨는 창입니다.
