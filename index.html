@@ -1,21 +1,22 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>실버벨 브레이크</title>
-<meta name="claude:search" content="실버벨 브레이크를 내려받는 페이지. 윈도우용 다운로드 단추, 설치와 실행 방법, 문의 링크와 저작권 안내만 있다. 검은 남색 바탕에 은방울꽃 로고와 고딕체 제목을 둔 단순한 공식 다운로드 페이지.">
+<meta name="claude:search" content="실버벨 브레이크를 소개하고 내려받는 페이지. 전투 영상과 게임 화면, 한 판의 흐름, 마법과 캐릭터 그림, 다운로드 단추, 설치와 실행 방법이 있다. 검은 남색 바탕의 무료 마법 배틀로얄 공식 페이지.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="실버벨 브레이크">
-<meta property="og:description" content="스튜디오 실버벨">
+<meta property="og:description" content="마법으로 싸우는 3인칭 배틀로얄. 윈도우 PC 무료.">
+<meta property="og:image" content="https://cyancurail.github.io/silverbell-break-game/img/battle.jpg">
 <link rel="icon" href="img/studio.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:#060814;color:#f3eff2;font:16px/1.7 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
-main,footer{width:100%;max-width:860px;margin-inline:auto;padding-inline:20px}
-main{flex:1;text-align:center;padding-block:clamp(48px,9vh,104px) 64px}
-main>img{width:150px;height:auto;display:block;margin:0 auto 8px}
-.st{font-weight:500;color:#dccbd5;margin-bottom:26px}
-h1{font-size:clamp(38px,8.4vw,76px);font-weight:900;line-height:1.15;letter-spacing:-.035em;margin:0 0 38px}
+main,footer{width:100%;max-width:1000px;margin-inline:auto;padding-inline:20px}
+main{flex:1;text-align:center;padding-block:clamp(36px,6vh,64px) 64px}
+main>img{width:112px;height:auto;display:block;margin:0 auto 8px}
+.st{font-weight:500;color:#dccbd5;margin-bottom:14px}
+h1{font-size:clamp(38px,8.4vw,76px);font-weight:900;line-height:1.15;letter-spacing:-.035em;margin:0 0 16px}
 .go{display:inline-block;width:min(100%,320px);padding:19px 24px;background:#f4e4ea;color:#14101a;font-size:21px;font-weight:700;line-height:1.3;text-decoration:none;border-radius:6px}
 .go:hover{background:#fff}
 :focus-visible{outline:3px solid #f0a9c4;outline-offset:4px}
@@ -27,21 +28,60 @@ footer{color:#a9a7bb;font-size:14px;padding-block:26px 40px;border-top:1px solid
 footer a{color:#f3eff2;display:inline-block;padding:9px 0;text-underline-offset:4px}
 footer p{margin:8px 0 0}
 @media(max-width:620px){.how{grid-template-columns:1fr;gap:36px}footer{width:calc(100% - 40px);padding-inline:0}}
+.lead{font-size:clamp(17px,2.4vw,20px);color:#f3eff2!important;margin:0 0 28px!important}
+img{max-width:100%}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px;margin-top:52px}
+.shots figure{margin:0}.shots figure:first-child{grid-column:1/-1}
+figure video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+figure img{display:block;height:auto;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+figcaption{font-size:14px;color:#a9a7bb;padding-top:8px;text-align:left}
+.sec{text-align:left;margin-top:clamp(56px,9vh,92px)}.sec p{margin:0 0 18px;color:#cfccdc}
+.play{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+.play img{display:block;width:100%;height:auto;border-radius:6px}
+.play li{padding:9px 0}.play li b{display:block}.play li span{color:#bdbacd}
+.wide{display:block;width:100%;height:auto;border-radius:6px}
+dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}dl div{display:grid;grid-template-columns:92px 1fr;padding:11px 0;border-bottom:1px solid #23263c}
+dt{color:#a9a7bb}dd{margin:0}
+.again{margin-top:64px}
+@media(max-width:620px){.play,dl{grid-template-columns:1fr}.shots{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <main>
 <img src="img/studio.png" width="310" height="275" alt=""><div class="st">스튜디오 실버벨</div>
 <h1>실버벨 브레이크</h1>
+<p class="lead">하늘에서 떨어져 마법으로 싸우는 3인칭 배틀로얄</p>
 <a class="go" href="https://github.com/cyancurail/silverbell-break-game/releases/download/v0.1.6/SilverbellBreak_v0.1.6_Windows.zip">다운로드</a>
-<p>윈도우 PC · 약 830MB · v0.1.8 시험판</p>
+<p>윈도우 PC · 무료 · 약 830MB · v0.1.8 시험판</p>
+<div class="shots">
+<figure><video id="battle" src="img/battle.mp4" poster="img/battle.jpg" autoplay muted loop playsinline controls aria-label="전투 장면 모음 영상"></video></figure>
+<figure><img src="img/drop.jpg" alt="하늘에서 떨어지는 캐릭터"><figcaption>강하</figcaption></figure>
+<figure><img src="img/railgun.jpg" alt="푸른 마법진에서 광선을 쏘는 장면"><figcaption>레일건</figcaption></figure>
+<figure><img src="img/lantern.jpg" alt="보랏빛 나비 떼가 상대에게 날아가는 장면"><figcaption>등불을 따라오렴</figcaption></figure>
+<figure><img src="img/queens.jpg" alt="보라색 마법진 위로 빛기둥이 떨어지는 장면"><figcaption>퀸즈 라스트 오더</figcaption></figure>
+<figure><img src="img/valley.jpg" alt="벚나무가 핀 계곡을 걷는 장면"><figcaption>계곡</figcaption></figure>
+<figure><img src="img/lobby.jpg" alt="우주가 내다보이는 로비"><figcaption>로비</figcaption></figure>
+</div>
+<section class="sec"><h2>한 판의 흐름</h2><div class="play">
+<ol><li><b>강하</b><span>하늘에서 전장으로 출격</span></li><li><b>수집</b><span>상자와 몬스터에게서 마법 · 장비 획득</span></li><li><b>전투</b><span>마법 다섯 개를 골라 장착. 비행과 블링크로 회피</span></li><li><b>재출격</b><span>15분까지는 쓰러져도 다시 출격</span></li><li><b>생존</b><span>20분부터 좁아지는 안전지대. 마지막까지 남으면 승리</span></li></ol>
+<img src="img/map.jpg" width="1000" height="1000" alt="위에서 본 오각형 전장"></div></section>
+<section class="sec"><h2>마법 80가지</h2><img class="wide" src="img/spells.webp" width="1200" height="450" alt="불, 얼음, 번개, 나비, 하트, 별 등 마법 아이콘 스물네 개"></section>
+<section class="sec"><h2>캐릭터 15명</h2><img class="wide" src="img/faces.jpg" width="1200" height="720" alt="게임 속 캐릭터 열다섯 명의 얼굴"></section>
+<section class="sec"><h2>받기 전에</h2><dl>
+<div><dt>가격</dt><dd>무료. 광고 · 결제 없음</dd></div><div><dt>계정</dt><dd>없이 바로 플레이</dd></div>
+<div><dt>혼자</dt><dd>봇과 한 판 가능. 튜토리얼 포함</dd></div><div><dt>함께</dt><dd>듀오 · 스쿼드 · 「친구와」</dd></div>
+<div><dt>인원</dt><dd>솔로 12 · 듀오 16 · 스쿼드 24</dd></div><div><dt>시간</dt><dd>한 판 최대 약 25분</dd></div>
+<div><dt>설치</dt><dd>설치 프로그램 없음. 압축만 풀어 실행</dd></div><div><dt>상태</dt><dd>시험판. 버그 제보 환영</dd></div></dl></section>
 <div class="how">
 <section><h2>설치</h2><ol><li>[다운로드]로 zip 파일 받기</li><li>zip 파일 우클릭 → 압축 풀기<br>(빈 공간 약 3GB)</li></ol></section>
 <section><h2>실행</h2><ol><li>압축을 푼 폴더 열기</li><li>SilverbellBreak.exe 더블클릭</li><li>「Windows의 PC 보호」 창이 뜨면<br>추가 정보 → 실행</li><li>로고 화면에 「업데이트」가 뜨면 누르기</li></ol></section>
 </div>
+<p class="again"><a class="go" href="https://github.com/cyancurail/silverbell-break-game/releases/download/v0.1.6/SilverbellBreak_v0.1.6_Windows.zip">다운로드</a></p>
 </main>
 <footer>
 <a href="https://github.com/cyancurail/silverbell-break-game/issues">버그 및 문의</a>
 <p>© 2026 스튜디오 실버벨 (STUDIO SILVER BELL). All rights reserved.</p>
+<p>음악 · 목소리 · 그림 · 캐릭터 모델은 AI 도구로 제작.</p>
 <p>비영리 무료 게임. 게임 파일의 수정 · 재배포 금지.</p>
 <p>사용한 에셋 · 글씨체의 저작권은 각 권리자에게 있으며, 출처와 라이선스는 압축 파일 안의 CREDITS.txt에 표기.</p>
 </footer>
+<script>if(matchMedia("(prefers-reduced-motion:reduce)").matches){const v=document.getElementById("battle");v.autoplay=false;v.pause()}</script>
 </body></html>
